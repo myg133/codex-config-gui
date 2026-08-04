@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/tauri-apps/tauri/develop/tooling/cli/src/schema/file-schema.json",
+  "identifier": "default",
+  "description": "Default capability for Codex Config",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:default",
+    "shell:default",
+    "fs:default",
+    "dialog:default",
+    "shell:allow-open"
+  ]
+}
